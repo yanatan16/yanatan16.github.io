@@ -13,7 +13,7 @@ _What is Niwot's Challenge?_ Niwot's Challenge (aka "Niwot's") is a footrace ins
 
 ### Race Preparedness:
 
-- _Fitness_: After [running the Barkley Marathons two months ago](2023/03/19/barkley-marathons-2023-race-report.html), I basically relaxed into a maintenance cycle, recouping some mental energy while trying to maintain the excellent fitness I had achieved.
+- _Fitness_: After [running the Barkley Marathons two months ago](/running/2023/03/19/barkley-marathons-2023-race-report.html), I basically relaxed into a maintenance cycle, recouping some mental energy while trying to maintain the excellent fitness I had achieved.
 
 - _Navigation_: This being my fifth time at Niwots, I have intimate knowledge of the course. It didn't change at all this year, so all I did in preparation is go out on the course enough to see (almost) all the book locations and routes.
 
