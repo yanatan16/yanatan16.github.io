@@ -1,5 +1,9 @@
 ---
 albums:
+- id: fall-2026
+  name: Fall 2026
+  count: 23
+  cover: https://photos.joneisen.me/fall-2026/.thumbnails/DSCF4284.jpg
 - id: high-lonesome-loop
   name: High Lonesome Loop
   count: 25
@@ -28,7 +32,3 @@ albums:
   name: Badwater Salton Sea 2026
   count: 93
   cover: https://photos.joneisen.me/badwater-salton-sea-2026/.thumbnails/DSCF3098.jpg
-- id: 2026-boulder-winter
-  name: Boulder Winter
-  count: 24
-  cover: https://photos.joneisen.me/2026-boulder-winter/.thumbnails/L1000098.jpg
