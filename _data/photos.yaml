@@ -2,7 +2,7 @@
 albums:
 - id: fall-2026
   name: Fall 2026
-  count: 23
+  count: 29
   cover: https://photos.joneisen.me/fall-2026/.thumbnails/DSCF4284.jpg
 - id: high-lonesome-loop
   name: High Lonesome Loop
