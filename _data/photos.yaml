@@ -8,6 +8,10 @@ albums:
   name: High Lonesome Loop
   count: 25
   cover: https://photos.joneisen.me/high-lonesome-loop/.thumbnails/DSCF4278.jpg
+- id: summer-2026
+  name: Summer 2026
+  count: 39
+  cover: https://photos.joneisen.me/summer-2026/.thumbnails/DSCF3769.jpg
 - id: ute-100-2026
   name: Ute 100 2026
   count: 58
@@ -20,10 +24,6 @@ albums:
   name: Maryland Trip 2026
   count: 18
   cover: https://photos.joneisen.me/maryland-trip-2026/.thumbnails/DSCF3917.jpg
-- id: summer-2026
-  name: Summer 2026
-  count: 39
-  cover: https://photos.joneisen.me/summer-2026/.thumbnails/DSCF3769.jpg
 - id: dash-n-dine-2026-week-3
   name: Dash N Dine 2026 Week 3
   count: 45
