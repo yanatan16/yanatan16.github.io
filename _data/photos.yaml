@@ -1,5 +1,9 @@
 ---
 albums:
+- id: 2026-todos-santos-trip
+  name: Todos Santos Trip
+  count: 18
+  cover: https://photos.joneisen.me/2026-todos-santos-trip/.thumbnails/DSCF4349.jpg
 - id: fall-2026
   name: Fall 2026
   count: 32
@@ -28,7 +32,3 @@ albums:
   name: Dash N Dine 2026 Week 3
   count: 45
   cover: https://photos.joneisen.me/dash-n-dine-2026-week-3/.thumbnails/DSCF3528.jpg
-- id: badwater-salton-sea-2026
-  name: Badwater Salton Sea 2026
-  count: 93
-  cover: https://photos.joneisen.me/badwater-salton-sea-2026/.thumbnails/DSCF3098.jpg
